@@ -2,6 +2,8 @@
 
 TeleCine es un reproductor y organizador de bibliotecas multimedia para Android, Android TV y Linux. Se distribuye por invitación a una comunidad privada. Permite organizar una biblioteca personal, usar servicios compatibles y vincular una cuenta propia de Trakt para gestionar listas y registrar reproducciones.
 
+[Ver el recorrido en vídeo de TeleCine](https://milnits.com/telecine.html) en [MilNits](https://milnits.com/).
+
 ## Política de privacidad
 
 ### Responsable y contacto
